@@ -6,6 +6,9 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.4.0
 Added support for Motion Builder
 
+# v0.4.0
+Added support for Motion Builder
+
 # v0.3.1
 Fixed issue with file permissions on the snapshot comments file
 
@@ -117,6 +120,8 @@ Various UI tweaks & fixes.  Added 'snapshot' interface to app for use by tk-nuke
 
 # v0.1.9
 First release to the Tank Store.
+
+
 
 
 
