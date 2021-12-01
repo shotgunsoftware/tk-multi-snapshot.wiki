@@ -6,7 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.9.1
 **2021-Dec-1**
 
-Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Developer Documentation pages.
+* Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Developer Documentation pages.
+* Removing deprecated Softimage engine.
 
 # v0.9.0
 **2021-Jun-09**
